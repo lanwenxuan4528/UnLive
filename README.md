@@ -4,6 +4,8 @@
 
 **[体验交互 Demo](https://lanwenxuan4528.github.io/UnLive/) · [阅读产品案例（PDF）](./unlive_case_.pdf) · [观看演示视频（MP4）](https://lanwenxuan4528.github.io/UnLive/unlive_demo.mp4)**
 
+> 演示视频为录屏，空间音频效果在视频中不太明显。想体验实际听感，可以先[下载示例音频（MP3）](https://lanwenxuan4528.github.io/UnLive/unlive_sample.mp3)，再上传到[在线 Demo](https://lanwenxuan4528.github.io/UnLive/)，切换场地和聆听位置试听。
+
 ![UnLive 的演唱会与 Livehouse 场景](./unlive-scenes.webp)
 
 ## 产品概览
